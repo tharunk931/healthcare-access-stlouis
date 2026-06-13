@@ -1,0 +1,27 @@
+Project: Healthcare Access Barriers — St. Louis Neighborhood Survey
+Evaluation question: Did the nonprofit's community outreach program increase healthcare access among high-risk residents in targeted neighborhoods?
+Design: Pre-post comparison. Administer the same survey 6 months after the intervention and compare high-risk rates in intervention neighborhoods vs. a matched control neighborhood.
+Key metrics we would track:
+
+% of residents flagged as high risk (our access_risk variable)
+% uninsured
+Average years since last doctor visit
+% reporting transportation barrier
+% reporting financial barrier
+
+Qualitative component: 8 to 10 focus group interviews in Baden, North Hampton, and The Gate District — our three 100% high-risk neighborhoods — to capture lived experience of change.
+Recommended interventions by neighborhood:
+
+Baden → weekend mobile clinic (time + transportation barriers)
+North Hampton → insurance navigation + copay assistance (financial barrier)
+Hyde Park → multilingual outreach worker (language + financial barriers tied)
+Carondelet → evening clinic hours (66.7% time & access barrier)
+
+Limitations to report to client:
+
+Data is simulated — real survey needed before acting on findings
+No random assignment — findings show association not causation
+25% missing income data — limits income analysis reliability
+Small low-risk group (11 people) — chi-square test unreliable
+
+
